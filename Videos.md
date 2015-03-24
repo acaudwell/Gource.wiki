@@ -1,4 +1,4 @@
-## Recording Videos
+_Recording videos of Gource_
 
 ### Video Capture Software
 
