@@ -19,7 +19,7 @@ Make sure you keep the window of Gource entirely visible while recording. If you
 
 You may want to record your video in widescreen as that is the trend for online video now days. You can record in 720p by adding `-1280x720` to the command line.
 
-Also check out the [Controls](http://code.google.com/p/gource/wiki/Controls) section of the wiki for steps to customize the look of Gource for your videos.
+Also check out the [Controls](Controls) section of the wiki for steps to customize the look of Gource for your videos.
 
 ### Linux / Mac
 
