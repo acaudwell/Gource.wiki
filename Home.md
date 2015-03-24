@@ -1,1 +1,4 @@
-Welcome to the Gource wiki!
+Welcome to the Gource Wiki!
+
+* [Controls](Controls)
+* [Videos](Videos)
