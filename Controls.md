@@ -1,7 +1,5 @@
 _An overview of the interactive controls and command line options_
 
-**Note**: some options may require the latest version of Gource.
-
 Check out the [Videos](Videos) section for examples and instructions for creating your own videos with Gource.
 
 ## Display Settings
