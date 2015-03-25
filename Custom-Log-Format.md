@@ -1,7 +1,5 @@
 _Use Gource to visualize other data sources via the custom log format option_
 
-## Custom Log Format
-
 ### Overview
 
 If you want to use Gource to visualize something other than the supported log formats, there is a pipe ('|') delimited custom log format option:
