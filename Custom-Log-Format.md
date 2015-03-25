@@ -1,4 +1,4 @@
-_using Gource to visualize other data sources via the custom log format option_
+_Use Gource to visualize other data sources via the custom log format option_
 
 ## Custom Log Format
 
