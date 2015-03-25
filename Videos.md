@@ -1,4 +1,4 @@
-_Recording videos of Gource_
+_How to record videos of Gource_
 
 ### Video Capture Software
 
