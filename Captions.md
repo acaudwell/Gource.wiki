@@ -2,8 +2,7 @@ _Add captions to Gource output._
 
 ### Overview
 
-Gource can display captions along the timeline by specifying a caption file
-(using **--caption-file**) in the pipe ('|') delimited format below:
+Gource can display captions along the timeline by specifying a caption file in the pipe ('|') delimited format below, via the **--caption-file** command-line option:
 
   * **timestamp** - A unix timestamp of when to display the caption.
   * **caption**   - The caption to appear.
