@@ -2,6 +2,7 @@ Welcome to the Gource Wiki!
 
 * [Controls](Controls)
 * [Videos](Videos)
+* [Captions](Captions)
 * [Custom Log Format](Custom-Log-Format)
 * [Gravatar Example](Gravatar Example)
 * [Mac Support](Mac-Support)
