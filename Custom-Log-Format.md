@@ -105,3 +105,9 @@ Gource doesn't include any built in support for Perforce currently. Olaf has cre
 ```
 p4 changes ...|awk '{print $2}'|p4 -x - describe -s|awk '(/^Change / || /^... /) {if ($1 == "Change") {u=substr($4,1,index($4,"@")-1); t = $(NF-1) " " $NF; gsub("/"," ",t); gsub(":"," ",t);time=mktime(t);} else {if ($NF=="add") {c="A";} else if ($NF=="delete") {c="D";} else {c="M";};f=substr($2,3,index($2,"#")-3);print time "|" u "|" c "|" f;}}'|sort -n
 ```
+
+### Fossil
+
+Kai has written a script that convert a [Fossil](https://www.fossil-scm.org) timeline to custom log format:
+
+https://github.com/klaute/fossil-scm_to_gource
