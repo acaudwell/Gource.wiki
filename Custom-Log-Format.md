@@ -111,3 +111,9 @@ p4 changes ...|awk '{print $2}'|p4 -x - describe -s|awk '(/^Change / || /^... /)
 Kai has written a script that convert a [Fossil](https://www.fossil-scm.org) timeline to custom log format:
 
 https://github.com/klaute/fossil-scm_to_gource
+
+### MediaWiki
+
+macbre has written a script that convert a [MediaWiki](http://mediawiki.org) edits history to custom log format:
+
+https://github.com/macbre/wiki-evolution
