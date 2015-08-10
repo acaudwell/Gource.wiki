@@ -5,6 +5,7 @@ Welcome to the Gource Wiki!
 * [Captions](Captions)
 * [Custom Log Format](Custom-Log-Format)
 * [Gravatar Example](Gravatar Example)
+* [Mashups](Mashups)
 * [Mac Support](Mac-Support)
 * [CVS](CVS)
 * [SVN](SVN)
