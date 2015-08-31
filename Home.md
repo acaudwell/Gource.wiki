@@ -5,7 +5,7 @@ Welcome to the Gource Wiki!
 * [Captions](Captions)
 * [Custom Log Format](Custom-Log-Format)
 * [Gravatar Example](Gravatar Example)
-* [Visualizing Multiple Repositories](Visualizing Multiple Repositories)
+* [Visualizing Multiple Repositories](Visualizing-Multiple-Repositories)
 * [Mac Support](Mac-Support)
 * [CVS](CVS)
 * [SVN](SVN)
