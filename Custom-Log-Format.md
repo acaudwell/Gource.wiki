@@ -117,3 +117,9 @@ https://github.com/klaute/fossil-scm_to_gource
 macbre has written a script that convert a [MediaWiki](http://mediawiki.org) edits history to custom log format:
 
 https://github.com/macbre/wiki-evolution
+
+### JIRA
+
+Andrei Rybak has written a script to convert a [JIRA](https://www.atlassian.com/software/jira) tickets history to custom log format:
+
+https://github.com/rybak/jira-gource
