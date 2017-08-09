@@ -7,14 +7,14 @@ Gource can display captions along the timeline by specifying a caption file in t
   * **timestamp** - A unix timestamp of when to display the caption.
   * **caption**   - The caption to appear.
 
-Entries must be in chronological order.
-
 ### Example
 
 ```
 1275543595|John joins the project
 1327553595|Version 1.0 released
 ```
+
+Entries must be in chronological order.
 
 ### Other Options
 
