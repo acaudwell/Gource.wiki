@@ -1,6 +1,6 @@
 _An overview of the interactive controls and command line options_
 
-Check out the [Videos](Videos) section for examples and instructions for creating your own videos with Gource.
+Check out the [Videos](Videos) page for examples and instructions for creating your own videos with Gource.
 
 ## Display Settings
 
