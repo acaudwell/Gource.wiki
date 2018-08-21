@@ -32,19 +32,20 @@ This assumes you have recent version of ffmpeg **with libx264 support**. Some di
 In one command (raw video piped directly into ffmpeg):
 
 ```
-gource -1280x720 -o - | ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i - -vcodec libx264 -preset ultrafast -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.mp4
+gource -1280x720 -o - | ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i - -vcodec libx264 -preset medium -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.mp4
 ```
 
 As two commands:
 
 ```
 gource -1280x720 -o gource.ppm
-ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i gource.ppm -vcodec libx264 -preset ultrafast -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.mp4
+ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i gource.ppm -vcodec libx264 -preset medium -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.mp4
 ```
+You can increase the `-crf` value to trade quality for a smaller output file size. Note that the quality of the 'bloom' is quite sensitive to compression. Also you can change the `-preset` to trade off encoding time with the output file size. See the [FFmpeg H.264 wiki](https://trac.ffmpeg.org/wiki/Encode/H.264) for more details.
 
 This one has the advantage of keeping the raw video file (gource.ppm) so you can go back and tweak the encoding parameters if you don't like the output quality or need a different video format without recording the video again. The disadvantage is that this raw uncompressed video and you can expect it to use up 100gs of gigs, so keep that in mind!
 
-You can interchange the extension 'mp4' with 'mkv' or 'avi' to get ffmpeg to use a different container format for the video. 'avi' is typically discouraged for long videos as there is a 2GB file limit associated with that format.
+The file extension 'avi' can be changed to 'mp4' or 'mkv' to get ffmpeg to use a different container format for the video. 'avi' is typically discouraged for long videos as there is a 2GB file limit associated with that format.
 
 **Note**: **ffmpeg seems to be a constantly moving target**, so you may find you need slightly different arguments with your version. There is a good guide to using x264 with ffmpeg [here](https://wiki.archlinux.org/index.php/FFmpeg).
 
@@ -62,10 +63,12 @@ Here is an example command-line using the built in PPM frame capture support and
 
 ```
 gource -1280x720 -o gource.ppm C:\\path\\to\\code\\repository
-C:\\ffmpeg\\bin\\ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i gource.ppm -vcodec libx264 -preset ultrafast -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.x264.avi
+C:\\ffmpeg\\bin\\ffmpeg -y -r 60 -f image2pipe -vcodec ppm -i gource.ppm -vcodec libx264 -preset medium -pix_fmt yuv420p -crf 1 -threads 0 -bf 0 gource.x264.avi
 ```
 
-You can interchange the extension 'avi' with 'mp4' or 'mkv' to get ffmpeg to use a different container format for the video. 'avi' is typically discouraged for long videos as there is a 2GB file limit associated with that format.
+You can increase the `-crf` value to trade quality for a smaller output file size. Note that the quality of the 'bloom' is quite sensitive to compression. Also you can change the `-preset` to trade off encoding time with the output file size. See the [FFmpeg H.264 wiki](https://trac.ffmpeg.org/wiki/Encode/H.264) for more details.
+
+The file extension 'avi' can be changed to 'mp4' or 'mkv' to get ffmpeg to use a different container format for the video. 'avi' is typically discouraged for long videos as there is a 2GB file limit associated with that format.
 
 You can get an `ffmpeg` build for Windows from [here](http://ffmpeg.zeranoe.com/).
 
