@@ -95,21 +95,9 @@ Various videos of projects created with Gource.
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=byNjZvZfvAM' target='_blank'><img src='http://img.youtube.com/vi/byNjZvZfvAM/0.jpg' width='425' height=344 /></a>
 
-### Trade Me
-
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=34j9SvtYShQ' target='_blank'><img src='http://img.youtube.com/vi/34j9SvtYShQ/0.jpg' width='425' height=344 /></a>
-
 ### Koha Library System
 
 <a href='http://www.youtube.com/watch?feature=player_embedded&v=Tl1a2VN_pec' target='_blank'><img src='http://img.youtube.com/vi/Tl1a2VN_pec/0.jpg' width='425' height=344 /></a>
-
-### OpenOffice
-
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=a-gAoYapM8U' target='_blank'><img src='http://img.youtube.com/vi/a-gAoYapM8U/0.jpg' width='425' height=344 /></a>
-
-### PHP
-
-<a href='http://www.youtube.com/watch?feature=player_embedded&v=jhbzEwxbCfI' target='_blank'><img src='http://img.youtube.com/vi/jhbzEwxbCfI/0.jpg' width='425' height=344 /></a>
 
 ### Homebrew
 
