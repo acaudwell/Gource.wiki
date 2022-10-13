@@ -6,7 +6,7 @@ By far the easiest way to record a video of Gource is using a third party video 
 
 I recommend these programs:
 
-  * [Open Broadcaster Software] (http://obsproject.com)
+  * [Open Broadcaster Software](http://obsproject.com)
   * [Fraps](http://www.fraps.com) (Windows)
 
 ### Raw Video Output and Encoding
