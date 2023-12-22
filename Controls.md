@@ -168,7 +168,7 @@ Press **S** to cycle through alternate colours for files and users. You can also
 
 ### Date Format
 
-Change the strftime format string Gource uses to display the current time (See strftime manual for [valid format strings](http://opengroup.org/onlinepubs/007908799/xsh/strftime.html)).
+Change the strftime format string Gource uses to display the current time (See strftime manual for [valid format strings](https://pubs.opengroup.org/onlinepubs/007908799/xsh/strftime.html)).
 
 ```
 gource --date-format "%D"
