@@ -4,7 +4,7 @@ _Use Gource to visualize other data sources via the custom log format option_
 
 If you want to use Gource to visualize something other than the supported log formats, there is a pipe ('|') delimited custom log format option:
 
-  * **timestamp** - A [unix timestamp](http://en.wikipedia.org/wiki/Unix_time) of when the update occured.
+  * **timestamp** -  An [ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) or [unix timestamp](http://en.wikipedia.org/wiki/Unix_time) of when the update occurred.
   * **username**  - The name of the user who made the update.
   * **type**      - initial for the update type - (**A**)dded, (**M**)odified or (**D**)eleted.
   * **file**      - Path of the file updated.
@@ -21,13 +21,13 @@ gource custom.log
 The user _andrew_ adding the file _src/main.cpp_:
 
 ```
-1275543595|andrew|A|src/main.cpp
+2010-06-03T05:39:55Z|andrew|A|src/main.cpp
 ```
 
 Adding the same file coloured red (FF0000):
 
 ```
-1275543595|andrew|A|src/main.cpp|FF0000
+2010-06-03T05:39:55Z|andrew|A|src/main.cpp|FF0000
 ```
 
 ### Streaming Custom Log Format via STDIN
